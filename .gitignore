@@ -1,0 +1,10 @@
+node_modules/
+dist/
+handoffproof-report/
+.handoffproof/
+coverage/
+*.log
+.DS_Store
+playwright-report/
+test-results/
+tmp/
