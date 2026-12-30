@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Buggy Launch Candidate</title>
+    <meta name="description" content="Intentional QA defects for HandoffProof tests." />
+    <meta property="og:title" content="Buggy Launch Candidate" />
+    <meta property="og:description" content="Intentional QA defects for HandoffProof tests." />
+    <link rel="icon" href="/favicon.png" />
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      header.site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 88px;
+        background: #111;
+        color: #fff;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        padding: 0 16px;
+      }
+      main { padding: 16px; }
+      .covered-action { margin-top: 12px; }
+      .overflow-wide {
+        width: 820px;
+        background: #f3c1c1;
+        padding: 12px;
+      }
+      .ghost-focus {
+        opacity: 0;
+        position: absolute;
+        left: 16px;
+        top: 220px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">Fixed header covering the first action</header>
+    <main>
+      <h1>Lorem ipsum dolor sit amet</h1>
+      <p>Questions? Email author@example.com before launch.</p>
+      <p><a href="mailto:author@example.com">author@example.com</a></p>
+      <button class="covered-action" type="button">Covered Action</button>
+      <div class="overflow-wide">This promotional strip is wider than a 390px phone viewport.</div>
+      <p><img src="/missing-hero.png" alt="Broken hero" width="240" height="120" /></p>
+      <p><a href="/does-not-exist">Broken documentation link</a></p>
+      <button class="ghost-focus" type="button">Invisible focus target</button>
+    </main>
+  </body>
+</html>

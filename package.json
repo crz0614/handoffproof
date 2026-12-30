@@ -1,0 +1,42 @@
+{
+  "name": "handoffproof",
+  "version": "0.1.0",
+  "description": "Local-first white-label pre-launch QA and client handoff proof generator for web agencies and freelancers.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "handoffproof": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test --test-timeout=180000 tests/*.test.ts",
+    "start": "node dist/cli.js",
+    "handoffproof": "node dist/cli.js"
+  },
+  "keywords": [
+    "qa",
+    "handoff",
+    "playwright",
+    "white-label",
+    "agency",
+    "audit",
+    "pre-launch"
+  ],
+  "dependencies": {
+    "commander": "^14.0.2",
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
